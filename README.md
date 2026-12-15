@@ -152,7 +152,7 @@ project/
 
 1. Клонировать репозиторий:
 
-   git clone https://github.com/user/project.git
+   git clone [https://github.com/vektomi/shestaya_potochka]
 
 2. Перейти в папку проекта.
 3. Установить необходимые зависимости.
