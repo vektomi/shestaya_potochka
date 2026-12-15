@@ -71,7 +71,7 @@
 - Игровой экран
 - Пауза и настройки
 ### Макеты Figma  
-[Открыть дизайн игры в Figma](https://www.figma.com/)  
+[Открыть дизайн игры в Figma](hhttps://www.figma.com/design/d1kAeDKGzN1RVTZje7jd23/Untitled?node-id=0-1&p=f&t=iJbdAaqp3Z2uBguv-0)  
 ### Скриншоты
 
 <details open>
