@@ -123,22 +123,50 @@
 ## 10. Структура проекта
 
 ```text
-shestaya_potochka/
+Shestaya potochka/
 │
 ├── game/
+│   ├── audio/
+│   ├── cache/
+│   │   ├── bytecode-312.rpyb
+│   │   ├── py3analysis.rpyb
+│   │   ├── screens.rpyb
+│   │   ├── shaders
+│   │
+│   ├── chapters/
+│   │   ├── chapter_1.rpy
+│   │   ├── chapter_1.rpyc
+│   │
+│   ├── characters/
+│   │   ├── characters.rpy
+│   │   ├── characters.rpyc
+│   │
+│   ├── gui/
 │   ├── images/
 │   │   ├── menu_bg.webp
-│   │   └── ...
 │   │
-│   ├── audio/
-│   ├── gui/
-│   ├── screens.rpy
-│   ├── script.rpy
-│   ├── options.rpy
+│   ├── libs/
+│   │   ├── libs
+│   │
+│   ├── mechanics/
+│   ├── saves/
+│   ├── tl/
 │   └── gui.rpy
+│   └── gui.rpy.1.bak
+│   └── gui.rpyc
+│   ├── options.rpy
+│   ├── options.rpyc
+│   ├── screens.rpy
+│   ├── screens.rpy.1.bak
+│   ├── screens.rpyc
+│   ├── script.rpy
+│   ├── script.rpyc
 │
 ├── README.md
 └── .gitignore
+└── errors
+└── log
+└── traceback
 ```
 
 ## 11. Установка и запуск
@@ -174,11 +202,6 @@ shestaya_potochka/
 Собственные ресурсы:
 - ![Дизайн персонажей](https://sun9-9.vkuserphoto.ru/s/v1/ig2/hC1yInadBzM2shtDnlLPvUucCXCbbahWKep_TWRiEFCSu9vZ65VtRhxu3yQU1h0nJF9f7w7kWf3zB60TlXqthXtbFBDs5A.jpg?quality=95&as=32x35,48x53,72x79,108x119,160x177,240x265,360x397,480x530,540x596,640x706,720x794,1080x1192,1280x1412,1440x1589,1856x2048&from=bu&cs=1856x0)
 - ![Фон главного меню](https://sun9-8.vkuserphoto.ru/s/v1/ig2/QQXMPhAImmZV6ri4HXDUGg8yDcvEIO8qlTJyQiu-aR3jqurthOqutUKYuvmtad5Xo8BHF0i5XnxDidVWEhW3t1AtmgTPWw.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x720,1440x810,1672x941&from=bu&u=8fq0XC9Q2G2jGcLNMxsIJXuYYuulFKaSBI1RWKdKj4Y&cs=1672x0)
-- [Графические материалы, разработанные командой]
-- [Музыка и звуковые эффекты, созданные командой]
-- [Другие авторские материалы]
+- ![Фон для сюжета](https://sun9-8.vkuserphoto.ru/s/v1/ig2/RbCHNCXXZ-V1NCiBKtXuYHiKQNj_M2tRF-k7Hu-um23SMfPu9jExcObQy0EC1UJ8d06p_GmLLuNrhxdunudJC6LOKRXd4g.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x720,1440x810,1672x941&from=bu&cs=1672x0)
 
 Сторонние ресурсы:
-- [Графические ассеты и их авторы, ссылка, лицензия]
-- [Музыка и звуковые эффектыи, их авторы, ссылка, лицензия]
-- [Шрифты и дополнительные материалы, их авторы, ссылка, лицензия]
