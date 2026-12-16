@@ -83,7 +83,7 @@
 <details>
   <summary>Игровой процесс</summary>
   <br>
-  <img src="[docs/images/gameplay.png](https://sun9-66.vkuserphoto.ru/s/v1/ig2/tn3lZrnjV_jV_V7QpsLgrecW2FXjTMXLW7Ky0xu_RKUulJ-ijUIaCAjkJ_nl0LU_52eeaVmYErueyi4Lf4Q6U_gYdQkJcQ.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1914x1076&from=bu&u=Wcm0gN0CsQqKDQdwF6qKYsBgm-JdC5CiUc1DhsonsAc&cs=1914x0)" width="700" alt="Игровой процесс">
+  <img src="https://sun9-66.vkuserphoto.ru/s/v1/ig2/tn3lZrnjV_jV_V7QpsLgrecW2FXjTMXLW7Ky0xu_RKUulJ-ijUIaCAjkJ_nl0LU_52eeaVmYErueyi4Lf4Q6U_gYdQkJcQ.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1914x1076&from=bu&u=Wcm0gN0CsQqKDQdwF6qKYsBgm-JdC5CiUc1DhsonsAc&cs=1914x0" width="700" alt="Игровой процесс">
 </details>
 
 <details>
