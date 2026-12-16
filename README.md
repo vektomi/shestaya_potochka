@@ -77,13 +77,13 @@
 <details open>
   <summary>Главное меню</summary>
   <br>
-  <img src="docs/images/menu.png" width="700" alt="Главное меню">
+  <img src="https://sun9-67.vkuserphoto.ru/s/v1/ig2/r-OcEpAl58dATcAsq_qwQbaiihKTp1ZTFMvZwaNBGeC0VjHfG8r6WvZA76rT-NMRG_e_l28-r5bqQOHFQH9oe6kg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1914x1076&from=bu&u=vHgEjlipkNwIpiuFisOL2TLLxJHKwN6vvGBFQZ32-50&cs=1914x0" width="700" alt="Главное меню">
 </details>
 
 <details>
   <summary>Игровой процесс</summary>
   <br>
-  <img src="docs/images/gameplay.png" width="700" alt="Игровой процесс">
+  <img src="[docs/images/gameplay.png](https://sun9-66.vkuserphoto.ru/s/v1/ig2/tn3lZrnjV_jV_V7QpsLgrecW2FXjTMXLW7Ky0xu_RKUulJ-ijUIaCAjkJ_nl0LU_52eeaVmYErueyi4Lf4Q6U_gYdQkJcQ.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1914x1076&from=bu&u=Wcm0gN0CsQqKDQdwF6qKYsBgm-JdC5CiUc1DhsonsAc&cs=1914x0)" width="700" alt="Игровой процесс">
 </details>
 
 <details>
@@ -161,9 +161,9 @@ shestaya_potochka/
 
 |Участник|Зона ответственности|GitHub|
 |----------|-----------------|--------|
-|Салко Виктория Алексеевна|Управление проектом, Графика, Игровые механики|[Профиль](https://github.com/vektomi)|
-|Придорогина Карина Константиновна|Игровой сюжет, Уровни|[Профиль](https://github.com/ukonakykara)|
-|Свиридова Елизавета Александровна|Игровые механики|[Профиль](https://github.com/)|
+|Салко Виктория Алексеевна|Управление проектом, Игровые механики, Тестирование|[Профиль](https://github.com/vektomi)|
+|Придорогина Карина Константиновна|Игровой сюжет, Отношения с персонажами|[Профиль](https://github.com/ukonakykara)|
+|Свиридова Елизавета Александровна|Игровые механики, Графика|[Профиль](https://github.com/)|
 |Порфирьев Никита Сергеевич|Интерфейс, Звуковое сопровождение|[Профиль](https://github.com/nikitaa21112009-commits)|
 
 
@@ -173,6 +173,7 @@ shestaya_potochka/
 
 Собственные ресурсы:
 - ![Дизайн персонажей](https://sun9-9.vkuserphoto.ru/s/v1/ig2/hC1yInadBzM2shtDnlLPvUucCXCbbahWKep_TWRiEFCSu9vZ65VtRhxu3yQU1h0nJF9f7w7kWf3zB60TlXqthXtbFBDs5A.jpg?quality=95&as=32x35,48x53,72x79,108x119,160x177,240x265,360x397,480x530,540x596,640x706,720x794,1080x1192,1280x1412,1440x1589,1856x2048&from=bu&cs=1856x0)
+- ![Фон главного меню](https://sun9-8.vkuserphoto.ru/s/v1/ig2/QQXMPhAImmZV6ri4HXDUGg8yDcvEIO8qlTJyQiu-aR3jqurthOqutUKYuvmtad5Xo8BHF0i5XnxDidVWEhW3t1AtmgTPWw.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x720,1440x810,1672x941&from=bu&u=8fq0XC9Q2G2jGcLNMxsIJXuYYuulFKaSBI1RWKdKj4Y&cs=1672x0)
 - [Графические материалы, разработанные командой]
 - [Музыка и звуковые эффекты, созданные командой]
 - [Другие авторские материалы]
